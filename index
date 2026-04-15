@@ -1,0 +1,72 @@
+<!DOCTYPE html> 
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Project 2 Proposal</title>
+        <link rel="stylesheet" href="styles.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+
+    <body>
+        <header>
+        <h1 id="top"><u>Project 2 Proposal</u><br>Michelle Henderson</h1>
+        </header>
+
+        <h2>Project Concept</h2>
+        <p>
+        The website I will design and develop will be called <em>Maryland Waterfront Brews</em> showcasing the best coffee shops in Maryland with waterfront views. 
+        <h3>Objective</h3>
+        The objectives of the website are to:
+        <ol> 
+        <li>Create a <strong>user-friendly, accessible website that is engaging and aesthetically pleasing.</strong></li>
+        <li>Provide information on little known coffee shops in Maryland with scenic views including description, address, photos and reviews.</li>
+        </ol>
+
+        <h3>Audience</h3>
+        The intended audience is Marylanders or those traveling to the state seeking out <em>unique</em> coffee shops with scenic views.
+        
+        <h3>Features</h3>
+        <h4>Features that will be incorporated are:</h4>
+        <ul>
+        <li>navigation menu</li>
+        <li>4 pages for coffee shops with waterfront views</li>
+        <li>image links</li>
+        <li>images</li>
+        <li>headings<li> 
+        <li>descriptions</li>
+        <li>address</li> 
+        <li>social media links</li>
+        <li>select hard-coded reviews</li>
+
+        </p>
+
+        <h2>Site Map</h2>
+        <p>
+         There will be five pages on the website:<br>
+         The home page and a page for each of the featured coffee shops. The main page will feature a hero image with reverse type site title as an h1, "Maryland Waterfront Brews." 
+         <br>Navigation on each page will be vertical on the right at the top. Below will be a grid featuring four images of coffee shops and the shop name. 
+         <br>Once the user clicks on an image, they will be taken to a page with the featured coffee shop. This page will be a two column grid layout with an image on the left and the information about the shop on the right.    
+        </p>
+        <img src="sitemap.png" alt="Site map of proposed website">
+
+        <h2>Wireframe</h2>
+        <img src="wireframe.png" alt="Site map of proposed website">
+        
+        <h2>Project Resources</h2>
+        <p>
+        One resource I will use when completing my final project is the website <a href ="https://www.w3schools.com/" target="_blank">w3schools.com. </a>
+        <br> I will reference the site for styling with CSS, creating a grid, and ensuring the website is responsive.
+        </p>
+        
+
+       
+        
+    
+    <footer>
+        <a href="#top">Go back to top</a>
+    </footer>
+
+
+    </body>
+    
+</html>
