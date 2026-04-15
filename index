@@ -14,7 +14,7 @@
 
         <h2>Project Concept</h2>
         <p>
-        The website I will design and develop will be called <em>Maryland Waterfront Brews</em> showcasing the best coffee shops in Maryland with waterfront views. 
+        The website I will design and develop will be called <em>Maryland Coastal Coffee </em> showcasing the best coffee shops in Maryland with waterfront views. 
         <h3>Objective</h3>
         The objectives of the website are to:
         <ol> 
@@ -43,7 +43,7 @@
         <h2>Site Map</h2>
         <p>
          There will be five pages on the website:<br>
-         The home page and a page for each of the featured coffee shops. The main page will feature a hero image with reverse type site title as an h1, "Maryland Waterfront Brews." 
+         The home page and a page for each of the featured coffee shops. The main page will feature a hero image with reverse type site title as an h1, "Maryland Coastal Coffee." 
          <br>Navigation on each page will be vertical on the right at the top. Below will be a grid featuring four images of coffee shops and the shop name. 
          <br>Once the user clicks on an image, they will be taken to a page with the featured coffee shop. This page will be a two column grid layout with an image on the left and the information about the shop on the right.    
         </p>
